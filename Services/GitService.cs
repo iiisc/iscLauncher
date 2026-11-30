@@ -30,10 +30,10 @@ public class GitService
 
     // Git for Windows' portable build, made for apps to carry. Pinned and checked, since the app runs it; the Update
     // MinGit workflow proposes a new pin when there's a newer one.
-    private const string MinGitUrl = "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/MinGit-2.56.0.4-64-bit.zip";
-    private const string MinGitSha256 = "e3bf78351fe777fba47ddee5950082f8a98bb0f02604fdc7ba3ee2cb68ffa877";
+    private const string MinGitUrl = "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip";
+    private const string MinGitSha256 = "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28";
     public const string MinGitName = "MinGit 2.56";
-    public const int MinGitDownloadMB = 38;
+    public const int MinGitDownloadMB = 50;
 
     // An installed Git goes first: its credential manager can still sign in to repos the app's GitHub login doesn't cover
     private static readonly string[] Candidates = ["git", Path.Combine(DownloadedGitDir, "cmd", "git.exe")];
