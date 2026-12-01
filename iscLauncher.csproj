@@ -33,7 +33,7 @@
 
   <ItemGroup>
     <!-- Just WinUI: the full Windows App SDK also ships its AI, ML and Widgets runtimes, about 50 MB the app doesn't use -->
-    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="1.8.260204000" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.0" />
   </ItemGroup>
 
   <PropertyGroup>
